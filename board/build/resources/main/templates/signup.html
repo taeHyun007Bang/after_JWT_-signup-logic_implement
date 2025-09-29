@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>login 화면에서 연결되는 회원가입</title>
+</head>
+<body>
+<form action="/board/signup" method="post"> <!-- 이부분은 현재 signup페이지를 켜질때를 윈한게 아니라 action즉 이 페이지에서 버튼을 누르면 post로 보내진다는뜻 이 부분이 없어도 signup 페이지는 켜짐-->
+    아이디 <input type="text" name="userLoginId"><br>
+    비밀번호 <input type="password" name="userLoginPassword"><br>
+    이메일 : <input type="email" name="userEmail" ><br><br>
+    활동네임 : <input type="text" name="userNickname"><br><br>
+    <input type="submit" value="회원가입">
+
+</form>
+
+</body>
+</html>
